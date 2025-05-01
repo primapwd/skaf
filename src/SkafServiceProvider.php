@@ -2,9 +2,9 @@
 
 namespace Primapwd\Skaf;
 
+use Primapwd\Skaf\Commands\SkafCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use Primapwd\Skaf\Commands\SkafCommand;
 
 class SkafServiceProvider extends PackageServiceProvider
 {
